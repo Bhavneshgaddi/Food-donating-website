@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HungerHalo - Donate Leftover Food</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <img src="/images/icon.jpg" alt="Plate Icon" />
+      <h1>Hunger<span>Halo</span></h1>
+    </div>
+    <nav>  
+    <a href="#about">About</a>
+    <a href="index.html">Home</a>
+    <a href="#donate">Donate</a>
+    <a href="#help">Ways to Help</a>
+    <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO with image tag -->
+  <section class="hero">
+    <img
+      src="/images/hero.jpg"
+      alt="Delicious Food"
+      class="hero-photo"/>
+    <div class="hero-text">
+      <h2>Turn Party Leftovers into Smiles</h2>
+      <br
+      
+      <p>Donate healthy leftover food to feed the hungry. Together, we can make a difference.</p>
+      <a href="#donate" class="btn">Donate Food Now</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="content with-image">
+    <h2>Our Mission</h2>
+    <div class="about-wrapper">
+      <img
+        src="/images/abouts.jpg"
+        alt="Food Donation"
+      />
+      <p>
+        HungerHalo connects people with surplus healthy food from events, parties, and gatherings to hungry individuals in need. We ensure that good food doesn’t go to waste — it goes where it’s needed most.
+      </p>
+    </div>
+  </section>
+
+  <!-- DONATION FORM -->
+  <section id="donate" class="content form-section">
+    <h2>Donate Food</h2>
+    <form name="food-donation" method="POST">
+      <label>Food Type</label>
+      <input type="text" name="foodType" placeholder="E.g. Rice, Bread, Curry" required />
+
+      <label>Quantity (Approx. servings)</label>
+      <input type="number" name="quantity" placeholder="E.g. 20" required />
+
+      <label>Pickup Address</label>
+      <textarea name="address" placeholder="Enter pickup location" required></textarea>
+
+      <label>Pickup Time</label>
+      <input type="time" name="pickupTime" required />
+
+      <label>Contact Number</label>
+      <input type="tel" name="contact" placeholder="E.g. 9876543210" required />
+
+      <button type="submit" class="btn">Submit Donation</button>
+    </form>
+  </section>
+  
+
+  <!-- WAYS TO HELP -->
+  <section id="help" class="content with-image">
+    <h2>Ways to Help</h2>
+    <div class="help-wrapper">
+      <img
+        src="/images/image.jpg"
+        alt="Volunteer Helping"
+      />
+      <ul>
+        <li>Donate your leftover food</li>
+        <li>Volunteer for food pickup & delivery</li>
+        <li>Spread awareness in your community</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <footer id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@hungerhalo.org</p>
+    <p>Phone: +91 98765 43210</p>
+    <p>&copy; 2025 HungerHalo - All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
